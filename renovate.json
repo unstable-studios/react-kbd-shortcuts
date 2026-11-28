@@ -1,0 +1,15 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "local>unstable-studios/renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "A published library: widen peer ranges instead of bumping them, so consumers keep the versions they can install.",
+      "matchDepTypes": [
+        "peerDependencies"
+      ],
+      "rangeStrategy": "widen"
+    }
+  ]
+}
